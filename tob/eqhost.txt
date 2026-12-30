@@ -1,0 +1,2 @@
+[LoginServer]
+Host=login.eqemulator.dev:15900

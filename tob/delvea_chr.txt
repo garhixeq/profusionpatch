@@ -1,0 +1,12 @@
+11
+dvs,dvs
+dke,dke
+dre,dre
+lvr,lvr
+seg,seg
+lsp,lsp
+lsq,lsq
+spq,spq
+cst,cst
+bas,bas
+gbn,gbn

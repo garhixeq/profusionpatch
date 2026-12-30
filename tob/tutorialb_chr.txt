@@ -1,0 +1,16 @@
+15
+dke,dke
+dre,dre
+spq,spq
+rkp,rkp
+seg,seg
+box,box_chr
+brl,brl_chr
+bon,bon_chr
+btn,btn
+cst,cst
+dsg,dsg
+rtn,rtn
+tar,tar
+gbn,gbn
+kbd,kbd

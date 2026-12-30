@@ -1,0 +1,7 @@
+6
+dvs,dvs
+ldr,ldr
+dke,dke
+cst,cst
+bas,bas
+gbn,gbn

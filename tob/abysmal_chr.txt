@@ -1,0 +1,9 @@
+8
+brl,brl_chr
+box,box_chr
+shp,shp_chr
+tmb,tmb_chr
+ttb,ttb_chr
+twf,twf_chr
+rtn,rtn
+hsm,hsm_chr

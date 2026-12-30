@@ -1,0 +1,16 @@
+15
+akm,akm_chr
+bac,bac_chr
+bgg,bgg_chr
+pir,pir_chr
+rnb,rnb_chr
+stu,stu_chr
+teg,teg_chr
+unb,unb_chr
+wet,wet_chr
+stm,stm_chr
+stg,stg_chr
+bwd,bwd_chr
+cro,cro_chr
+sdf,sdf_chr
+sdm,sdm_chr

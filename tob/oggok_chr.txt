@@ -1,0 +1,11 @@
+10
+arm,arm_chr
+bat,bat_chr
+fis,fis_chr
+frt,frt_chr
+gor,gor_chr
+okf,okf_chr
+okm,okm_chr
+rat,rat_chr
+grm,grm_chr
+gbn,gbn

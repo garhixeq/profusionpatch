@@ -1,0 +1,17 @@
+16
+gul,gul
+gum,gum
+wok,wok
+jub,jub_chr
+she,she
+t08,t08
+bnf,bnf
+bnm,bnm
+cwg,cwg
+exo,exo
+mtr,mtr
+swc,swc
+cwr,cwr
+ork,ork
+wwf,wwf
+zmm,zmm

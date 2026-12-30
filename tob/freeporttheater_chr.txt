@@ -1,0 +1,6 @@
+5
+gem,gem_chr
+sdc,sdc_chr
+scr,scr_chr
+bse,bse
+zmm,zmm

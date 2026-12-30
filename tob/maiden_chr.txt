@@ -1,0 +1,17 @@
+16
+akn,akn_chr
+akm,akm_chr
+bat,bat_chr
+gal,gal_chr
+kes,kes_chr
+sdm,sdm_chr
+teg,teg_chr
+vac,vac_chr
+vol,vol_chr
+vpm,vpm_chr
+stm,stm_chr
+stg,stg_chr
+bwd,bwd_chr
+btn,btn
+sdf,sdf_chr
+wol,wol_chr

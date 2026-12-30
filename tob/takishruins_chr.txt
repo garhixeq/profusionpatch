@@ -1,0 +1,11 @@
+10
+eem,eem
+eef,eef
+smd,smd
+scr,scr_chr
+glm,glm
+tar,tar
+tra,tra
+unm,unm
+eel,eel_chr
+fel,fel_chr

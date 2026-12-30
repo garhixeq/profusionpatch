@@ -1,0 +1,8 @@
+7
+muh,muh_chr
+se2,se2
+alg,alg
+cwg,cwg
+npt,npt_chr
+rim,rim_chr
+tel,tel

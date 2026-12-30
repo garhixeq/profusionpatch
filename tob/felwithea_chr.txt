@@ -1,0 +1,13 @@
+12
+dri,dri_chr
+faf,faf_chr
+fef,fef_chr
+fem,fem_chr
+fis,fis_chr
+gol,gol_chr
+gff,gff_chr
+orc,orc_chr
+pif,pif_chr
+pir,pir_chr
+rat,rat_chr
+gbn,gbn

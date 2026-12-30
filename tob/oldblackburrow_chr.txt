@@ -1,0 +1,10 @@
+9
+fis,fis_chr
+isb,isb_chr
+i12,i12
+gnd,gnd
+pir,pir_chr
+gnl,gnl
+snk,snk
+gig,gig
+kor,kor

@@ -1,0 +1,12 @@
+11
+myg,myg
+pma,pma
+drg,drg
+mph,mph
+cst,cst
+cok,thurgadinb2_chr
+cof,cof_chr
+com,com_chr
+cub,cub_chr
+gol,golvel_chr
+wlm,wlm_chr

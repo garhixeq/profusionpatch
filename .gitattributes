@@ -1,0 +1,2 @@
+# Never change line endings: the patcher checks every file by MD5
+* -text

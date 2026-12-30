@@ -1,0 +1,16 @@
+15
+spd,spd_chr
+ana,ana_chr
+bkn,bkn_chr
+spl,spl_chr
+pri,pri_chr
+fug,fug_chr
+ikg,ikg_chr
+lcr,lcr_chr
+paf,paf_chr
+rgm,rgm_chr
+trk,trk_chr
+udf,udf_chr
+udk,udk_chr
+vac,vac_chr
+aam,aam

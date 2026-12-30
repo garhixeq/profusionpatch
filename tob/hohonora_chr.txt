@@ -1,0 +1,12 @@
+11
+bkn,bkn_chr
+bwd,bwd_chr
+dra,dra_chr
+dr2,dr2_chr
+rzm,rzm_chr
+rem,rem_chr
+wru,wru_chr
+ana,ana_chr
+stm,stm_chr
+stg,stg_chr
+aam,aam

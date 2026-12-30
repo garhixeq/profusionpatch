@@ -1,0 +1,17 @@
+16
+lmf,lmf_chr
+lmm,lmm_chr
+har,har_chr
+muh,muh_chr
+rem,rem_chr
+rnb,rnb_chr
+rgm,rgm_chr
+rhp,rhp_chr
+sdm,sdm_chr
+sgr,sgr_chr
+teg,teg_chr
+tho,tho_chr
+unb,unb_chr
+vac,vac_chr
+sdf,sdf_chr
+skn,skn_chr

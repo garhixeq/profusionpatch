@@ -1,0 +1,15 @@
+14
+rtn,rtn
+btn,btn
+dke,dke
+tar,tar
+snk,snk
+btl,btl
+bat,bat
+bix,bix_chr
+rif,rif_chr
+rim,rim_chr
+sna,sna_chr
+was,was_chr
+wol,wol_chr
+zom,zom_chr

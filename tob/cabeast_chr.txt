@@ -1,0 +1,16 @@
+15
+fsk,fsk_chr
+fud,fud_chr
+bac,bac_chr
+fis,fis_chr
+icn,icn_chr
+icf,icf_chr
+icm,icm_chr
+ikg,ikg_chr
+ikh,ikh_chr
+lee,lee_chr
+scr,scr_chr
+sim,sim_chr
+ssn,ssn_chr
+gbn,gbn
+mos,mos_chr

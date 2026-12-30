@@ -1,0 +1,12 @@
+11
+gal,gal_chr
+srv,srv_chr
+lcr,lcr_chr
+rhp,rhp_chr
+sch,sch_chr
+snn,snn_chr
+teg,teg_chr
+stm,stm_chr
+stg,stg_chr
+bwd,bwd_chr
+kha,kha_chr

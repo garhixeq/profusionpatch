@@ -1,0 +1,7 @@
+6
+fug,fug_chr
+owb,owb_chr
+shr,shr_chr
+unb,unb_chr
+wet,wet_chr
+skn,skn_chr

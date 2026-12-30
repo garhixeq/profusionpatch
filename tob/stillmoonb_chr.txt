@@ -1,0 +1,13 @@
+12
+dke,dke
+mdr,mdr
+ans,ans
+dvs,dvs
+lmf,lmf_chr
+lmm,lmm_chr
+onm,onm
+cst,cst
+krn,krn
+pma,pma
+tar,tar
+gbn,gbn

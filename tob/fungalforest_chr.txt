@@ -1,0 +1,17 @@
+16
+gum,gum
+mph,mph
+nin,nin_chr
+rnb,rnb_chr
+paf,paf_chr
+gig,gig
+fgp,fgp
+gyo,gyo
+cam,cam
+btl,btl
+cls,cls
+clw,clw
+snk,snk
+tar,tar
+tel,tel
+fng,fng

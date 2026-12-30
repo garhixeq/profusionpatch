@@ -1,0 +1,17 @@
+16
+brv,brv_chr
+she,she
+sdc,sdc_chr
+mph,mph
+prt,prt
+i07,i07
+wae,wae
+rob,rob
+eru,eru
+aam,aam
+cst,cst
+glb,glb
+gus,gus
+gbn,gbn
+i10,i10
+t07,t07

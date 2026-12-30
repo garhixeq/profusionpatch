@@ -1,0 +1,15 @@
+14
+row,row
+b07,b07
+b08,b08
+dvs,dvs
+gum,gum
+b09,b09
+b10,b10
+ala,ala
+wlf,wlf
+sdv,sdv
+i23,i23
+i26,i26
+gus,gus
+i10,i10

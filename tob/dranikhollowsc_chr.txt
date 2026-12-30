@@ -1,0 +1,6 @@
+5
+dma,dma
+btn,btn
+ddm,ddm
+rtn,rtn
+rif,rif_chr

@@ -1,0 +1,16 @@
+15
+myg,myg
+cdm,cdm
+diw,diw_chr
+dra,dra_chr
+efr,efr_chr
+ena,ena_chr
+fsg,fsg_chr
+gol,gol_chr
+gar,gar_chr
+stg,stg_chr
+stm,stm_chr
+stm,stm_chr
+stg,stg_chr
+bwd,bwd_chr
+wol,wol_chr

@@ -1,0 +1,14 @@
+13
+pir,pir_chr
+prt,prt
+fis,fis_chr
+frt,frt_chr
+fun,fun_chr
+kob,kob_chr
+rat,rat_chr
+grf,grf_chr
+grm,grm_chr
+spi,spi_chr
+mos,mos_chr
+tar,tar
+gbn,gbn

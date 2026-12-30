@@ -1,0 +1,3 @@
+2
+hsm,hsm_chr
+pri,pri_chr

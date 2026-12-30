@@ -1,0 +1,16 @@
+15
+tar,tar
+dre,dre
+pma,pma
+snk,snk
+mmy,mmy_chr
+fpm,fpm_chr
+ghu,ghu_chr
+gri,gri_chr
+lif,lif_chr
+qcf,qcf_chr
+qcm,qcm_chr
+sna,sna_chr
+wol,wol_chr
+zof,zof_chr
+zom,zom_chr

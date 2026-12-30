@@ -1,0 +1,10 @@
+9
+fgi,fgi_chr
+icn,icn_chr
+icf,icf_chr
+icm,icm_chr
+sed,sed_chr
+sim,sim_chr
+ssn,ssn_chr
+yet,yet_chr
+kgo,kgo_chr

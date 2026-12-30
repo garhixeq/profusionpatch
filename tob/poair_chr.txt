@@ -1,0 +1,14 @@
+13
+myg,myg
+amp,amp_chr
+spd,spd_chr
+spl,spl_chr
+dji,dji_chr
+phx,phx_chr
+phy,phy_chr
+qzt,qzt_chr
+str,str_chr
+efe,efe_chr
+xeg,xeg_chr
+ana,ana_chr
+aam,aam

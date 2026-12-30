@@ -1,0 +1,11 @@
+10
+blv,blv
+fgt,fgt
+mnt,mnt
+szk,szk
+wil,wil_chr
+dcm,dcm
+shl,shl
+kbd,kbd
+ork,ork
+wwf,wwf

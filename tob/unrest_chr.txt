@@ -1,0 +1,17 @@
+16
+bet,bet_chr
+bgm,bgm_chr
+der,der_chr
+fun,fun_chr
+gdm,gdm_chr
+ghu,ghu_chr
+gol,gol_chr
+kob,kob_chr
+mim,mim_chr
+min,min_chr
+pir,pir_chr
+ten,ten_chr
+wil,wil_chr
+zof,zof_chr
+zom,zom_chr
+rea,rea_chr

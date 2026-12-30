@@ -1,0 +1,17 @@
+16
+box,box_chr
+bix,bix_chr
+brf,brf_chr
+brm,brm_chr
+dri,dri_chr
+faf,faf_chr
+fis,fis_chr
+gob,gob_chr
+orc,orc_chr
+pif,pif_chr
+pir,pir_chr
+rat,rat_chr
+rim,rim_chr
+gbn,gbn
+rif,rif_chr
+wol,wol_chr

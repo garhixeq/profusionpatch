@@ -1,0 +1,15 @@
+14
+eey,eey_chr
+mnt,mnt
+beh,beh_chr
+fis,fis_chr
+fun,fun_chr
+gar,gar_chr
+gob,gob_chr
+gol,gol_chr
+mim,mim_chr
+min,min_chr
+orc,orc_chr
+pir,pir_chr
+sna,sna_chr
+cub,cub_chr

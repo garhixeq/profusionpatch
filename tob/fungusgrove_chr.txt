@@ -1,0 +1,14 @@
+13
+fug,fug_chr
+gal,gal_chr
+srv,srv_chr
+muh,muh_chr
+net,net_chr
+shr,shr_chr
+snn,snn_chr
+unb,unb_chr
+wet,wet_chr
+ow2,ow2
+krk,krk_chr
+kha,kha_chr
+skn,skn_chr

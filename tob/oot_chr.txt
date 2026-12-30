@@ -1,0 +1,12 @@
+11
+cst,cst
+pir,qeynos_chr
+ddm,ddm
+avi,avi_chr
+fis,fis_chr
+gar,gar_chr
+liz,liz_chr
+mer,mer_chr
+qcf,qcf_chr
+qcm,qcm_chr
+sha,sha_chr

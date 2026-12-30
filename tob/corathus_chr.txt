@@ -1,0 +1,11 @@
+10
+spq,spq
+crh,crh
+fgp,fgp
+cwg,cwg
+rtn,rtn
+shl,shl
+snk,snk
+tar,tar
+fng,fng
+mnr,mnr

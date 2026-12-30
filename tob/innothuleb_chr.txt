@@ -1,0 +1,16 @@
+15
+frt,frt_chr
+fun,fun_chr
+vac,vac_chr
+kob,kob_chr
+rat,rat_chr
+sna,sna_chr
+spi,spi_chr
+bdr,bdr
+zof,zof_chr
+zom,zom_chr
+rtn,rtn
+snk,snk
+tar,tar
+fng,fng
+kbd,kbd

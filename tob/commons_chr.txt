@@ -1,0 +1,11 @@
+10
+tar,tar
+snk,snk
+mmy,mmy_chr
+pma,pma
+fpm,fpm_chr
+ghu,ghu_chr
+pir,pir_chr
+qcf,qcf_chr
+qcm,qcm_chr
+sna,sna_chr

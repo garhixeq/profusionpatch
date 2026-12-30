@@ -1,0 +1,15 @@
+14
+goo,goo_chr
+mal,mal_chr
+pir,pir_chr
+rak,rak_chr
+vac,vac_chr
+scr,scr_chr
+sha,sha_chr
+clg,clg_chr
+brc,brc_chr
+spd,spd_chr
+btn,btn
+rtn,rtn
+spt,spt
+zmm,zmm

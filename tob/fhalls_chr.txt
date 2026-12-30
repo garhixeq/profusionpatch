@@ -1,0 +1,9 @@
+8
+tln,tln
+btn,btn
+rtn,rtn
+tgo,tgo
+bal,bal
+eru,eru
+sph,sph_chr
+xeg,xeg_chr

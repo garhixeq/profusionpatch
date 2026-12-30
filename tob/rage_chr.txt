@@ -1,0 +1,9 @@
+8
+blv,blv
+dvs,dvs
+udk,udk_chr
+glb,glb
+eve,eve
+kbd,kbd
+spt,spt
+zmm,zmm

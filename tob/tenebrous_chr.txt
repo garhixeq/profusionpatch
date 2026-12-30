@@ -1,0 +1,12 @@
+11
+bat,bat_chr
+gmf,gmf_chr
+gmm,gmm_chr
+gmn,gmn_chr
+kes,kes_chr
+sdm,sdm_chr
+sow,sow_chr
+teg,teg_chr
+vol,vol_chr
+vpm,vpm_chr
+sdf,sdf_chr

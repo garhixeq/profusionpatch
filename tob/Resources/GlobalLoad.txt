@@ -1,0 +1,114 @@
+1,1,TFFFC,GlobalFroglok_chr,Loading Frogloks
+1,1,TFFTC,GlobalPCFroglok_chr,Loading Guktans
+1,1,TFFFE,frogequip,Loading Froglok Equipment
+1,1,TFFFC,ock_chr,Loading Classic Chokadai
+1,1,TFFFC,nck_chr,Loading Chokadai
+1,1,TFFFC,lwf_chr,Loading Wolves
+1,1,TFFFC,lwe_chr,Loading Spirit Wolves
+1,1,TFFFC,owf_chr,Loading Classic Wolves
+1,1,TFFFC,owe_chr,Loading Classic Spirit Wolves
+1,1,TFFFC,oel_chr,Loading Classic Elementals
+1,1,TFFFC,otg_chr,Loading Classic Tigers
+1,0,TFFFC,olg_chr,Loading Classic Golems
+1,0,TFFFC,och_chr,Loading Classic Chests
+1,1,TFFFC,skt_chr,Loading LDON Skeletons
+1,1,TFFTC,lsk_chr,Loading Luclin Skeletons
+1,1,TFFFC,osk_chr,Loading Classic Skeletons
+1,1,TFFFC,ske_v2_chr,Loading Skeletons
+1,1,TFFFE,Global_obj,Loading Character Equipment Files
+1,1,TFTFE,GEquip,Loading Character Equipment Files
+1,0,TFFFC,minipom200_chr,seliF tnempiuqE retcarahC gnidaoL
+2,0,TFFFE,GEquip8,Loading Character Equipment Files
+2,0,TFFFE,GEquip2,Loading Character Equipment Files
+2,0,TFFFU,grass,Loading Flora
+2,0,TFFFE,GEquip5,Loading Character Equipment Files
+2,0,TFFFE,GEquip4,Loading Character Equipment Files
+2,0,TFFFE,GEquip3,Loading Character Equipment Files
+2,0,TFFFE,loyequip,Loading Character Equipment Files
+2,0,TFFFE,ldonequip,Loading Character Equipment Files
+2,0,TFFFE,gatesequip,Loading Character Equipment Files
+2,0,TFFFE,it101084,Loading Furniture Files
+3,0,TFFFC,rap_chr,Loading Raptors
+3,0,TFFFC,dpm_chr,Loading Pirates
+3,0,TFFFC,dpf_chr,Loading Pirates
+3,0,TFFFC,epm_chr,Loading Pirates
+3,0,TFFFC,epf_chr,Loading Pirates
+3,0,TFFFC,gpm_chr,Loading Pirates
+3,0,TFFFC,gpf_chr,Loading Pirates
+3,0,TFFFC,hpf_chr,Loading Pirates
+3,0,TFFFC,hpm_chr,Loading Pirates
+3,0,TFFFC,opf_chr,Loading Pirates
+3,0,TFFFC,opm_chr,Loading Pirates
+3,0,TFFFC,tbm_chr,Loading Pirates
+3,0,TFFFC,tbf_chr,Loading Pirates
+3,0,TFFFC,tzm_chr,Loading Troll Zombies
+3,0,TFFFC,tzf_chr,Loading Troll Zombies
+3,0,TFFFC,tnf_chr,Loading Taelosians
+3,0,TFFFC,tnm_chr,Loading Taelosians
+3,0,TFFFC,drk_chr,Loading Drakes
+3,0,TFFFC,all_chr,Loading Alligators
+3,0,TFFFC,tpn_chr,Loading Spires
+3,0,TFFFC,tig_chr,Loading Tigers
+3,0,TFFFC,wol_v2_chr,Loading Wolves
+3,0,TFFFC,woe_v2_chr,Loading Spirit Wolves
+3,0,TFFFC,wof_chr,Loading Chokadai
+3,0,TFFFC,iks_chr,Loading Iksar Skeletons
+3,0,TFFFC,spe_chr,Loading Spectres
+3,0,TFFFC,Global4_chr,Loading Characters
+3,0,TFFFC,boat_chr,Loading Rowboats
+3,0,TFFFC,ele_chr,Loading Elementals
+3,0,TFFFC,eye_chr,Loading Eyes
+3,0,TFFFC,ivm_chr,Loading Invisible Men
+3,0,TFFFC,wer_chr,Loading Werewolves
+3,1,TFFFC,Global_chr,Loading Player Characters
+3,0,TFFFC,fgh_chr,Loading Froglok Ghosts
+3,0,TFFFC,mmm_chr,Loading Vampires
+3,0,TFFFC,mmf_chr,Loading Vampires
+3,0,TFFFC,ila_chr,Loading Ikaavs
+3,0,TFFFC,jkr_chr,Loading Jokesters
+3,0,TFFFC,mmy_chr,Loading Mummies
+4,0,TFFFC,bea_chr,Loading Bears
+4,0,TFFFC,bri_chr,Loading Gods
+4,0,TFFFC,caz_chr,Loading Gods
+4,0,TFFFC,ero_chr,Loading Gods
+4,0,TFFFC,inn_chr,Loading Gods
+4,0,TFFFC,ral_chr,Loading Gods
+4,0,TFFFC,sol_chr,Loading Gods
+4,0,TFFFC,tri_chr,Loading Gods
+4,0,TFFFC,tun_chr,Loading Gods
+4,0,TFFFC,kar_chr,Loading Gods
+4,0,TFFFC,imp_chr,Loading Imps
+4,0,TFFFC,sca_chr,Loading Scarecrows
+4,0,TFFFC,fmt_chr,Loading Drogmors
+4,0,TFFFC,brv_chr,Loading Blood Ravens
+4,0,TFFFC,phx_chr,Loading Phoenixes
+4,0,TFFFC,dri_chr,Loading Drixies
+4,0,TFFFC,yet_chr,Loading Yetis
+4,0,TFFFC,stc_chr,Loading Saber-toothed Cats
+4,0,TFFFC,ten_chr,Loading Tentacle Terrors
+4,0,TFFFC,mim_chr,Loading Mimics
+4,0,TFFFC,wil_chr,Loading Will-O-Wisps
+4,0,TFFFC,ssk_chr,Loading Sarnak Skeletons
+4,0,TFFFC,vek_chr,Loading Veksars
+4,0,TFFFC,slg_chr,Loading Hraquis
+4,0,TFFFC,spi_chr,Loading Spiders
+4,0,TFFFC,gob_chr,Loading Goblins
+4,0,TFFFC,orc_chr,Loading Orcs
+4,0,TFFFC,gia_chr,Loading Giants
+4,0,TFFFC,pum_chr,Loading Pumas
+4,0,TFFFC,frt_chr,Loading Tadpoles
+4,0,TFFFC,rat_chr,Loading Rats
+4,0,TFFFC,arm_chr,Loading Armadillos
+4,0,TFFFC,bet_chr,Loading Fire Beetles
+4,0,TFFFC,wrb_chr,Loading War Boars
+4,0,TFFFC,Global3_chr,Loading Global Items and Equipment
+3,0,TFFFE,snk,Loading Warders
+3,0,TFFFC,btn,Loading Warders
+3,0,TFFFC,eey_chr,Loading Warders
+3,0,TFFFC,grn,Loading Warders
+3,0,TFFFC,dsg,Loading Warders
+3,0,TFFFC,spq,Loading Warders
+3,0,TFFFC,dvs,Loading Warders
+3,0,TFFFC,fng,Loading Warders
+3,0,TFFFC,clw,Loading Warders
+3,0,TFFFC,bas,Loading Warders

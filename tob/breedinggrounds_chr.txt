@@ -1,0 +1,16 @@
+15
+vrm,vrm_chr
+drl,drl
+dke,dke
+shd,shd
+dre,dre
+dbp,dbp
+ldr,ldr
+drs,drs
+spi,spi_chr
+cht,cht
+dkm,dkm
+drg,drg
+i10,i10
+t05,t05
+tar,tar

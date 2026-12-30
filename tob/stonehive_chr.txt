@@ -1,0 +1,17 @@
+16
+bix,bix_chr
+was,was_chr
+snn,snn_chr
+rkp,rkp
+crh,crh
+fgp,fgp
+smd,smd
+i02,i02
+i07,i07
+lmf,lmf_chr
+lmm,lmm_chr
+bxi,bxi
+tar,tar
+dkf,dkf
+dkm,dkm
+fng,fng

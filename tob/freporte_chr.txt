@@ -1,0 +1,17 @@
+16
+tpo,tpo_chr
+bat,bat_chr
+bet,bet_chr
+bgm,bgm_chr
+der,der_chr
+fis,fis_chr
+fpm,fpm_chr
+ghu,ghu_chr
+orc,orc_chr
+qcf,qcf_chr
+qcm,qcm_chr
+rat,rat_chr
+sha,sha_chr
+sna,sna_chr
+swo,swo_chr
+wol,wol_chr

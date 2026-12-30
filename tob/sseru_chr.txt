@@ -1,0 +1,14 @@
+13
+myg,myg
+lcr,lcr_chr
+mim,mim_chr
+net,net_chr
+rem,rem_chr
+rnb,rnb_chr
+ser,ser_chr
+zel,zel_chr
+stm,stm_chr
+stg,stg_chr
+bwd,bwd_chr
+hhm,hhm_chr
+qcm,qcm_chr

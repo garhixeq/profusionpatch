@@ -1,0 +1,17 @@
+16
+gmf,gmf_chr
+gmm,gmm_chr
+gmn,gmn_chr
+kes,kes_chr
+mim,mim_chr
+rnb,rnb_chr
+rhp,rhp_chr
+scr,scr_chr
+sow,sow_chr
+vac,vac_chr
+vsk,vsk_chr
+vsg,vsg_chr
+xhm,xhm
+xim,xim
+gbn,gbn
+hsm,hsm_chr

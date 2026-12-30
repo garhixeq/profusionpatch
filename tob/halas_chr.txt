@@ -1,0 +1,15 @@
+14
+dji,dji_chr
+fis,fis_chr
+ghu,ghu_chr
+gnn,gnn_chr
+gob,gob_chr
+hlf,hlf_chr
+hlm,hlm_chr
+pir,pir_chr
+pum,pum_chr
+rat,rat_chr
+zof,zof_chr
+zom,zom_chr
+gbn,gbn
+wol,wol_chr

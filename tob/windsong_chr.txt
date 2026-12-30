@@ -1,0 +1,14 @@
+13
+kng,kng
+brx,brx
+aie,aie
+dvs,dvs
+i26,i26
+bdr,bdr
+i16,i16
+ala,ala
+i10,i10
+inv,inv
+mud,mud
+swi,swi
+btn,btn

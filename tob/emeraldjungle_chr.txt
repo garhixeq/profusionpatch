@@ -1,0 +1,17 @@
+16
+fud,fud_chr
+rkp,rkp
+wil,wil_chr
+dra,dra_chr
+gor,gor_chr
+icn,icn_chr
+icf,icf_chr
+icm,icm_chr
+ikg,ikg_chr
+lee,lee_chr
+mep,mep_chr
+ssk,ssk_chr
+sim,sim_chr
+ssn,ssn_chr
+mos,mos_chr
+woe,woe_chr

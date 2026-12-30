@@ -1,0 +1,13 @@
+12
+myg,myg
+cdm,cdm
+akn,akn_chr
+akm,akm_chr
+gsn,gsn_chr
+gsf,gsf_chr
+gsm,gsm_chr
+goo,goo_chr
+mim,mim_chr
+sdm,sdm_chr
+sgr,sgr_chr
+sdf,sdf_chr

@@ -1,0 +1,12 @@
+11
+srw,srw_chr
+bac,bac_chr
+brn,brn_chr
+icn,icn_chr
+icf,icf_chr
+icm,icm_chr
+qcf,qcf_chr
+sim,sim_chr
+ssn,ssn_chr
+spi,spi_chr
+kgo,kgo_chr

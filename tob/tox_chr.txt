@@ -1,0 +1,13 @@
+12
+tar,tar
+rtn,rtn
+grl,grl
+cpm,cpm_chr
+egm,egm_chr
+fgp,fgp
+fis,fis_chr
+kob,kob_chr
+pif,pif_chr
+pir,pir_chr
+sku,sku_chr
+sna,sna_chr

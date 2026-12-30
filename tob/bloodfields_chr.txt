@@ -1,0 +1,16 @@
+15
+fra,fra
+mnt,mnt
+dsf,dsf
+bat,bat_chr
+dma,dma
+rkp,rkp
+dbx,dbx
+iwh,iwh_chr
+isb,isb_chr
+ihu,ihu_chr
+ddm,ddm
+ddv,ddv
+dsg,dsg
+tgo,tgo
+eel,eel_chr

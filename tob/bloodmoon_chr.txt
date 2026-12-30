@@ -1,0 +1,15 @@
+14
+spq,spq
+seg,seg
+drc,drc
+crs,crs
+box,box_chr
+brl,brl_chr
+bon,bon_chr
+wok,wok
+she,she
+xef,xef
+xem,xem
+tar,tar
+wor,wor
+ork,ork

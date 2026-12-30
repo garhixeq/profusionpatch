@@ -1,0 +1,6 @@
+5
+ala,ala
+rdg,rdg
+bny,bny
+pma,pma
+wor,wor

@@ -1,0 +1,14 @@
+13
+gem,paineel_chr
+gef,paineel_chr
+gdm,unrest_chr
+fgh,fgh_chr
+tar,tar
+dke,dke
+bgm,bgm_chr
+fpm,fpm_chr
+qcf,qcf_chr
+qcm,qcm_chr
+sna,sna_chr
+wol,wol_chr
+zom,zom_chr

@@ -1,0 +1,14 @@
+13
+bet,bet_chr
+spi,spi_chr
+ten,ten_chr
+goo,goo_chr
+fmp,fmp_chr
+gtd,gtd_chr
+stf,stf_chr
+spd,spd_chr
+gob,gob_chr
+kob,kob_chr
+fel,fel_chr
+gbn,gbn
+kbd,kbd

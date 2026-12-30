@@ -1,0 +1,16 @@
+15
+bgm,bgm_chr
+egm,egm_chr
+fpm,fpm_chr
+gar,gar_chr
+gol,gol_chr
+ngm,ngm_chr
+orc,orc_chr
+qcf,qcf_chr
+qcm,qcm_chr
+rat,rat_chr
+vsf,vsf_chr
+vsm,vsm_chr
+grm,grm_chr
+grf,grf_chr
+gbn,gbn

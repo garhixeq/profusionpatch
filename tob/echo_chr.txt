@@ -1,0 +1,14 @@
+13
+fug,fug_chr
+muh,muh_chr
+rem,rem_chr
+shn,shn_chr
+shr,shr_chr
+sgr,sgr_chr
+teg,teg_chr
+tho,tho_chr
+unb,unb_chr
+stm,stm_chr
+stg,stg_chr
+bwd,bwd_chr
+mos,mos_chr

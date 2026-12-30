@@ -1,0 +1,12 @@
+11
+drf,drf_chr
+drm,drm_chr
+fsg,fsg_chr
+gdm,gdm_chr
+orc,orc_chr
+rgm,rgm_chr
+sed,sed_chr
+spi,spi_chr
+ten,ten_chr
+cof,cof_chr
+com,com_chr

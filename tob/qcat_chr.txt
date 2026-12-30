@@ -1,0 +1,16 @@
+15
+bat,bat_chr
+bet,bet_chr
+bgm,bgm_chr
+fis,fis_chr
+min,min_chr
+pir,pir_chr
+qcf,qcf_chr
+qcm,qcm_chr
+rat,rat_chr
+sha,sha_chr
+sna,sna_chr
+spi,spi_chr
+zof,zof_chr
+zom,zom_chr
+cub,cub_chr

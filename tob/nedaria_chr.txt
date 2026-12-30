@@ -1,0 +1,11 @@
+10
+gri,gri_chr
+pir,pir_chr
+stu,stu_chr
+pbr,pbr_chr
+paf,paf_chr
+shp,shp_chr
+pma,pma
+snk,snk
+bas,bas
+wol,wol_chr

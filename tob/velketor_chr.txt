@@ -1,0 +1,13 @@
+12
+cdm,cdm
+spc,spc_chr
+efr,efr_chr
+gol,golvel_chr
+gar,garvel_chr
+kob,kob_chr
+spi,spi_chr
+stg,stg_chr
+stm,stm_chr
+ten,ten_chr
+cof,cof_chr
+com,com_chr

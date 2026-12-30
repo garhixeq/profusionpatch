@@ -1,0 +1,16 @@
+15
+tre,tre_chr
+kes,kes_chr
+mim,mim_chr
+rnb,rnb_chr
+rhp,rhp_chr
+snn,snn_chr
+teg,teg_chr
+unb,unb_chr
+vac,vac_chr
+vpm,vpm_chr
+box,box_chr
+v3m,v3m
+onf,onf
+i10,i10
+skn,skn_chr

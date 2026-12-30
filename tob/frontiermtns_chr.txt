@@ -1,0 +1,14 @@
+13
+sim,sim_chr
+sif,sif_chr
+lmf,lmf_chr
+lmm,lmm_chr
+brn,brn_chr
+fgi,fgi_chr
+icn,icn_chr
+icf,icf_chr
+icm,icm_chr
+spi,spi_chr
+srw,srw_chr
+yet,yet_chr
+kgo,kgo_chr

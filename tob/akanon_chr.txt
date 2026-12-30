@@ -1,0 +1,15 @@
+14
+b09,b09
+cln,cln_chr
+clf,clf_chr
+clm,clm_chr
+fis,fis_chr
+fun,fun_chr
+kob,kob_chr
+min,min_chr
+orc,orc_chr
+pir,pir_chr
+rat,rat_chr
+sna,sna_chr
+spi,spi_chr
+gbn,gbn

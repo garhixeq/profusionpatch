@@ -1,0 +1,8 @@
+7
+box,box_chr
+crl,crl
+fgp,fgp
+nmp,nmp_chr
+cst,cst
+dcm,dcm
+wwf,wwf

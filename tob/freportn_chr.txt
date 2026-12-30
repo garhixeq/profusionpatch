@@ -1,0 +1,14 @@
+13
+bgm,bgm_chr
+der,der_chr
+fpm,fpm_chr
+orc,orc_chr
+pir,pir_chr
+qcf,qcf_chr
+qcm,qcm_chr
+rat,rat_chr
+spi,spi_chr
+bkn,bkn_chr
+mar,mar_chr
+wru,wru_chr
+woe,woe_chr

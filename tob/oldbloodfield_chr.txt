@@ -1,0 +1,11 @@
+10
+dma,dma
+dsf,dsf
+iwh,iwh_chr
+isb,isb_chr
+ihu,ihu_chr
+icy,icy
+i00,i00
+i09,i09
+ddm,ddm
+i10,i10

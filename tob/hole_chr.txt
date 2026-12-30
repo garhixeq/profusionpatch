@@ -1,0 +1,17 @@
+16
+cdf,cdf
+cdm,cdm
+gef,gef_chr
+gem,gem_chr
+ghu,ghu_chr
+gol,gol_chr
+mim,mim_chr
+vrm,vrm_chr
+spi,spi_chr
+zof,zof_chr
+zom,zom_chr
+ggl,ggl_chr
+i15,i15
+lmm,lmm_chr
+eel,eel_chr
+ggy,ggy

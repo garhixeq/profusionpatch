@@ -1,0 +1,17 @@
+16
+dvs,dvs
+gem,gem_chr
+sdc,sdc_chr
+smd,smd
+bse,bse
+bsg,bsg
+btn,btn
+glb,glb
+tra,tra
+vaf,vaf
+vam,vam
+fry,fry
+ggy,ggy
+hrs,hrs
+unm,unm
+wwf,wwf

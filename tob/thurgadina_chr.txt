@@ -1,0 +1,12 @@
+11
+bat,bat_chr
+diw,diw_chr
+fsg,fsg_chr
+gdm,gdm_chr
+goo,goo_chr
+otm,otm_chr
+rat,rat_chr
+spi,spi_chr
+cof,cof_chr
+com,com_chr
+wol,wol_chr

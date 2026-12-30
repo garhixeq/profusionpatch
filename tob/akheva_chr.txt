@@ -1,0 +1,9 @@
+8
+akn,akn_chr
+akm,akm_chr
+sdm,sdm_chr
+sgr,sgr_chr
+teg,teg_chr
+vac,vac_chr
+vsg,vsg_chr
+sdf,sdf_chr

@@ -1,0 +1,9 @@
+8
+tar,tar
+dke,dke
+bgm,bgm_chr
+ghu,ghu_chr
+sna,sna_chr
+wol,wol_chr
+zof,zof_chr
+zom,zom_chr

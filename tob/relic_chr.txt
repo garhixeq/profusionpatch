@@ -1,0 +1,16 @@
+15
+ans,ans
+dre,dre
+dvs,dvs
+ldr,ldr
+mdr,mdr
+sdr,sdr
+wil,wil_chr
+onm,onm
+frd,frd
+glb,glb
+glm,glm
+scu,scu
+srn,srn
+ael,ael_chr
+eel,eel_chr

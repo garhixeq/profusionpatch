@@ -1,0 +1,12 @@
+11
+bat,bat_chr
+beh,beh_chr
+fis,fis_chr
+frt,frt_chr
+fun,fun_chr
+gar,gar_chr
+gol,gol_chr
+mim,mim_chr
+min,min_chr
+spi,spi_chr
+rea,rea_chr

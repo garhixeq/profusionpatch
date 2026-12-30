@@ -1,0 +1,13 @@
+12
+crs,crs
+dvs,dvs
+spq,spq
+fgt,fgt
+gfr,gfr
+mth,mth
+gul,gul
+gum,gum
+pma,pma
+tar,tar
+i10,i10
+wol,wol_chr

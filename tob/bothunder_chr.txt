@@ -1,0 +1,17 @@
+16
+sdm,sdm_chr
+dvs,dvs
+btp,btp_chr
+brv,brv_chr
+der,der_chr
+kar,kar_chr
+ggl,ggl_chr
+sce,sce_chr
+stf,stf_chr
+stg,stg_chr
+skr,skr_chr
+ssa,ssa_chr
+sta,sta_chr
+svo,svo_chr
+str,str_chr
+wol,wol_chr

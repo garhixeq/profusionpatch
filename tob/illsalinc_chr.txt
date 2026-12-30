@@ -1,0 +1,9 @@
+8
+dma,dma
+kor,kor
+cdr,cdr
+cst,cst
+dcm,dcm
+shl,shl
+ggy,ggy
+zmm,zmm

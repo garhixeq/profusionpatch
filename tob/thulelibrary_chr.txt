@@ -1,0 +1,13 @@
+12
+dvs,dvs
+bkd,bkd
+i11,i11
+spq,spq
+xef,xef
+xem,xem
+xhf,xhf
+xhm,xhm
+rdg,rdg
+aam,aam
+dkf,dkf
+dkm,dkm

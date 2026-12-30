@@ -1,0 +1,15 @@
+14
+cst,cst
+tzm,tzm_chr
+tzf,tzf_chr
+tar,tar
+rtn,rtn
+btn,btn
+snk,snk
+bwd,bwd_chr
+bat,bat
+dru,dru_chr
+gdr,gdr_chr
+goo,goo_chr
+sna,sna_chr
+vrm,vrm_chr

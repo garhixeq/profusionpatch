@@ -1,0 +1,15 @@
+14
+gol,gol_chr
+gia,gia_chr
+dke,dke
+ikg,ikg_chr
+brn,brn_chr
+dev,dev_chr
+drf,drf_chr
+drm,drm_chr
+icf,icf_chr
+icm,icm_chr
+goo,goo_chr
+srw,srw_chr
+sim,sim_chr
+kgo,kgo_chr

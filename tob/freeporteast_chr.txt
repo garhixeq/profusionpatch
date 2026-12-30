@@ -1,0 +1,13 @@
+12
+flg,flg
+shi,shi
+scr,scr_chr
+qcm,qcm_chr
+qcf,qcf_chr
+fpm,fpm_chr
+bgm,bgm_chr
+brl,brl_chr
+stm,stm_chr
+stg,stg_chr
+bwd,bwd_chr
+hrs,hrs

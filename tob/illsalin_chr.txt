@@ -1,0 +1,14 @@
+13
+dma,dma
+dke,dke
+dre,dre
+crl,crl
+drc,drc
+kor,kor
+dcm,dcm
+shl,shl
+snk,snk
+tar,tar
+ggy,ggy
+ork,ork
+zmm,zmm

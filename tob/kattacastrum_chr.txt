@@ -1,0 +1,11 @@
+10
+dvs,dvs
+aie,aie
+eae,eae
+fie,fie
+wae,wae
+glm,glm
+hnf,hnf
+hnm,hnm
+shs,shs
+i10,i10

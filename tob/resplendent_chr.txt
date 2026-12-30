@@ -1,0 +1,16 @@
+15
+brx,brx
+gr1,gr1
+sey,sey
+cry,cry
+i26,i26
+ala,ala
+dre,dre
+cub,cub_chr
+swi,swi
+bny,bny
+i10,i10
+mos,mos_chr
+rtn,rtn
+snk,snk
+zmm,zmm

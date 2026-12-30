@@ -1,0 +1,9 @@
+8
+kor,kor
+krb,krb
+rkp,rkp
+cst,cst
+dcm,dcm
+shl,shl
+bas,bas
+ork,ork

@@ -1,0 +1,17 @@
+16
+fgp,fgp
+kor,kor
+box,box_chr
+brl,brl_chr
+bon,bon_chr
+crl,crl
+btn,btn
+cst,cst
+cwg,cwg
+dcm,dcm
+rtn,rtn
+shl,shl
+snk,snk
+bas,bas
+ork,ork
+wwf,wwf
